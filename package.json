@@ -1,0 +1,13 @@
+{
+  "name": "openclaw-monitor",
+  "version": "1.0.0",
+  "description": "OpenClaw system health monitor with dashboard",
+  "main": "monitor.js",
+  "scripts": {
+    "start": "node monitor.js",
+    "dev": "node monitor.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
